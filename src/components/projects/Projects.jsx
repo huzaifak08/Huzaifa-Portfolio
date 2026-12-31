@@ -9,7 +9,7 @@ function Projects() {
         <span className="eyebrow">Projects</span>
         <h2 className="section-title">Things I&apos;ve shipped.</h2>
         <p className="section-sub">
-          Production apps live on the App Store and Google Play.
+          Apps and tools for the web, Windows, iOS and Android.
         </p>
       </div>
       <div className={styles.projects}>

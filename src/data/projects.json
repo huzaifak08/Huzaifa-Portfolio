@@ -1,5 +1,41 @@
 [
   {
+    "title": "Raza — Website & Chrome Extension",
+    "imageSrc": "projects/raza-web.webp",
+    "description": "Team meetings where everyone points at the shared screen with their own named cursor. The Chrome extension draws those cursors right on the shared tab.",
+    "skills": ["React", "TypeScript", "LiveKit", "WebRTC", "PHP", "Chrome Extension"],
+    "links": [
+      { "label": "Open Raza", "url": "https://raza.huzaifakhan.com/" },
+      { "label": "GitHub", "url": "https://github.com/huzaifak08/raza" }
+    ]
+  },
+  {
+    "title": "Raza for Windows",
+    "imageSrc": "projects/raza-desktop.webp",
+    "description": "Desktop app that shows the team's named cursors on top of the whole shared screen, not just a browser tab.",
+    "skills": ["Flutter", "LiveKit", "WebRTC", "Windows"],
+    "links": [
+      { "label": "Microsoft Store", "url": "https://apps.microsoft.com/detail/9P3VDC75N1V5" },
+      { "label": "GitHub", "url": "https://github.com/huzaifak08/raza/releases/latest" }
+    ]
+  },
+  {
+    "title": "Digital Munshi — Web App",
+    "imageSrc": "projects/digital-munshi-web.webp",
+    "description": "Bookkeeping and ledgers in the browser, using the same account as the Digital Munshi app.",
+    "skills": ["Flutter", "Firebase", "Riverpod", "Node.js"],
+    "links": [
+      { "label": "Open web app", "url": "https://digitalmunshi.huzaifakhan.com/" }
+    ]
+  },
+  {
+    "title": "Digital Munshi — Mobile & Desktop",
+    "imageSrc": "projects/digital-munshi-apps.webp",
+    "description": "Digital Munshi's bookkeeping and ledgers as native apps for phones and desktop computers.",
+    "skills": ["Flutter", "Firebase", "Riverpod", "Node.js"],
+    "status": "coming-soon"
+  },
+  {
     "title": "QLU World",
     "imageSrc": "projects/world.webp",
     "description": "Virtual office for businesses.",
@@ -13,51 +49,5 @@
     "description": "Social App for People to connect.",
     "skills": ["Flutter", "PostgreSql", "Riverpod", "TypeScript"],
     "demo": "https://apps.apple.com/ph/app/qlu-roundtable/id6472044990"
-  },
-  {
-    "title": "Sprint 14",
-    "imageSrc": "projects/sprint14.webp",
-    "description": "Track all Personal, Business or Event Base Ledgers(expenses) without any hastle.",
-    "skills": ["Flutter", "Firebase", "Riverpod", "CI/CD", "Method Channel"],
-    "demo": "https://play.google.com/store/apps/details?id=com.zaifii.sprint_14&hl=en",
-    "source": "https://github.com/huzaifak08/Sprint-14/actions"
-  },
-  {
-    "title": "Sonixa",
-    "imageSrc": "projects/sonixa.webp",
-    "description": "Listen to offline music, having a beautiful UI with awesome UX",
-    "skills": [
-      "Flutter",
-      "Riverpod",
-      "Method Channel",
-      "CI/CD",
-      "GitHub Actions"
-    ],
-    "demo": "https://play.google.com/store/apps/details?id=com.farrukh.coctio",
-    "source": "https://github.com/huzaifak08/Sonixa"
-  },
-  {
-    "title": "Shiftipoz",
-    "imageSrc": "projects/shiftipoz.webp",
-    "description": "A Platform to Buy, Sell, Rent or Giveaway your books (In initial phase only).",
-    "skills": [
-      "Flutter",
-      "Firebase",
-      "Riverpod",
-      "Sqlite",
-      "Fleet / Telematics",
-      "Google Maps",
-      "CI/CD"
-    ],
-    "demo": "https://play.google.com/store/apps/details?id=com.firoz.shiftipoz",
-    "source": "https://github.com/huzaifak08/Shiftipoz"
-  },
-  {
-    "title": "Quibl",
-    "imageSrc": "projects/quibl.webp",
-    "description": "Learn Daily is a streamlined, distraction-free app designed for lifelong learners.",
-    "skills": ["Flutter", "Sqlite", "Riverpod"],
-    "demo": "https://play.google.com/store/apps/details?id=com.farooq.quibl",
-    "source": "https://github.com/huzaifak08/Quibl"
   }
 ]

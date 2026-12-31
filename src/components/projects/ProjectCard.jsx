@@ -14,9 +14,17 @@ const getLinkLabel = (url) => {
   return "Source";
 };
 
-function ProjectCard({
-  project: { title, imageSrc, description, skills, demo, source },
-}) {
+// A project lists its buttons in `links` ({ label, url }), or the older
+// `demo` / `source` pair, whose labels are worked out from the URL.
+const getLinks = ({ links, demo, source }) =>
+  links ??
+  [demo, source].filter(Boolean).map((url) => ({ label: getLinkLabel(url), url }));
+
+function ProjectCard({ project }) {
+  const { title, imageSrc, description, skills, status } = project;
+  const comingSoon = status === "coming-soon";
+  const links = comingSoon ? [] : getLinks(project);
+
   return (
     <article className={`glass glass-interactive reveal ${styles.container}`}>
       <div className={styles.media}>
@@ -26,6 +34,7 @@ function ProjectCard({
           className={styles.image}
           loading="lazy"
         />
+        {comingSoon && <span className={styles.badge}>Coming soon</span>}
       </div>
       <div className={styles.content}>
         <h3 className={styles.title}>{title}</h3>
@@ -38,25 +47,22 @@ function ProjectCard({
           ))}
         </ul>
         <div className={styles.links}>
-          {demo && (
-            <a
-              href={demo}
-              className="btn btn-primary"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {getLinkLabel(demo)}
-            </a>
-          )}
-          {source && (
-            <a
-              href={source}
-              className="btn btn-glass"
-              target="_blank"
-              rel="noreferrer"
-            >
-              {getLinkLabel(source)}
-            </a>
+          {comingSoon ? (
+            <span className={`btn btn-glass ${styles.soon}`} aria-disabled="true">
+              In development
+            </span>
+          ) : (
+            links.map((link, i) => (
+              <a
+                key={link.url}
+                href={link.url}
+                className={`btn ${i === 0 ? "btn-primary" : "btn-glass"}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {link.label}
+              </a>
+            ))
           )}
         </div>
       </div>
